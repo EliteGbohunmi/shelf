@@ -3,6 +3,7 @@ import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 
 export default defineConfig({
+  base: '/shelf/', // CRITICAL for GitHub Pages
   plugins: [
     react(),
     VitePWA({
@@ -20,9 +21,9 @@ export default defineConfig({
         theme_color: '#1f3d2f',
         background_color: '#f5f0e6',
         display: 'standalone',
-        start_url: '/',
+        start_url: '/shelf/',
         icons: [
-          { src: '/icon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' }
+          { src: '/shelf/icon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' }
         ]
       }
     })
